@@ -328,7 +328,7 @@ button {
   height: 100%;
   position: relative !important;
   z-index: auto !important;
-  background: url('assets/balanza.png') right center/cover no-repeat !important;
+  background: url('assets/balanza.webp') right center/cover no-repeat !important;
   display: flex;
   align-items: flex-end;
   justify-content: flex-start;
@@ -642,6 +642,7 @@ button {
   align-items: center;
   justify-content: center;
   width: 100%;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
 }
 
 .video-cta h2 {
@@ -965,7 +966,7 @@ textarea {
   left: 0;
   width: 100%;
   z-index: 0;
-  background-image: linear-gradient(rgba(20, 41, 31, 0.85), rgba(20, 41, 31, 0.85)), url('assets/footer.png');
+  background-image: linear-gradient(rgba(20, 41, 31, 0.85), rgba(20, 41, 31, 0.85)), url('assets/footer.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
